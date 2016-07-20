@@ -14,5 +14,7 @@ Welcome to the project4 wiki!
 ##Stage 3:
 * **Movement Restrictions** - Critters cannot move twice in the same 
 * **Run away from conflict** - Critters can invoke walk or run from fight() under certain circumstance laid out in the PDF
+* **Three Critter Encounter** - Handle the encounters one by one in an arbitrary order
+* **Rolling Dice** - Use the Critter.getRandomInt() for all of your random numbers
 
 More stuff to be added starting on page 7 of the PDF
