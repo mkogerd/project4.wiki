@@ -10,6 +10,8 @@ Welcome to the project4 wiki!
 * **Cull Critters** - Death is in full bloom and it's time to harvest. Remove all of the dead critters from the critter collection
 * **Run function** - Invoked within each step, moves critter two position in any direction. Deducts run_energy_cost from the invoking critter. Can't be called in same step as the walk function.
 * **Encounters Between Critters** - When two critters encounter the same position, an encounter takes place. This can include A.fight(B.toString()), B.fight(A.toString())... More implementation in PDF
+* **Reproduce Critters** - called from doTime() or fight()
+* **Algae and TestCritter subclasses
 
 ##Stage 3:
 * **Movement Restrictions** - Critters cannot move twice in the same 
