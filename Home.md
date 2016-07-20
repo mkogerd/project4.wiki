@@ -4,6 +4,8 @@ Welcome to the project4 wiki!
 * **Critter Collection** - Create and maintain a collection (e.g., List, or Set) of Critters
 * **Time Steps** - Implement worldTimeStep() in Critter.java. It should call doTimeStep() (implemented within each subclass) for each critter and resolve any critter conflicts
 * **Walk function** - Invoked within each step, moves critter one position in any direction. Deducts walk_energy_cost from the invoking critter. Can't be called in same step as the run function.
+* **View component** - implement public static display world method. Prints the pretty symbolic map
+* **Controller Component** - I have not read into this enough
 
 ##Stage 2:
 * **Offspring** - Some doTimeStep() functions will spawn offspring
